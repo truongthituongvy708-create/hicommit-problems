@@ -1,10 +1,13 @@
 #include <stdio.h>
 
 int main() {
-   int k;
+   long long k;
   long long tong_tien = 0;
-  scanf("%d", &k);
-if (k <= 50) {
+  scanf("%lld", &k); 
+  if   ( k< 0){
+     tong_tien =0;
+  }
+ else if (k <= 50) {
   tong_tien = k * 1678;
 }
 else if (k <= 100) {
