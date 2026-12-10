@@ -1,24 +1,27 @@
 #include <stdio.h>
 
 int main() {
-  long long k;
-  if (scanf("%lld, &k") != 1) {
-  }
-  return 0;
+  long long k, tong_tien = 0;
+  scanf("%lld, &k");
+if (k <= 50) {
+  tong_tien = k * 1678;
 }
-long long b1 = (k>50) ? 50 : k;
-long long b2 = (k>50) ? ((k . 100) ? 50 : k - 50) : 0
-long long b3 = (k>100) ?((k > 200) ? 100 : k-100) :;
-long long b4 = (K > 200) ? ((k > 300) ? 100 : k-200) : 0;
-long long b5 =( k > 300) ? ((k > 400) ? 100 : k- 300) : 0;
-long long b6 = (k > 400) ? (k - 400) : 0;
+else if (k <= 100) {
+  tong_tien = 50 * 1678 + (k - 50 ) * 1734;
+}
+else if (k <=200) {
+  tong_tien = 50 * 1678 + 50 * 1734 (k - 100) * 2014;
+}
+else if (k <=300) {
+  tong_tien = 50 * 1678 + 50 * 1734 + 100 * 2014 + (k - 200) * 2536;
+}
 
-long long  total = b1 * 1678ll
-                + b2 * 1734ll
-                + b3 * 2014ll
-                + b4 *2536LL
-                + b5 *2834ll
-                + b6 * 2927ll;
-printf("%lld\n", total);
+else if (k <= 400) {
+  tong_tien = 50 * 1678 + 50 * 1734 + 100 * 2014 + 100 * 2536 + (k - 300) * 2536;
+}
+else if {
+  tong_tien = 50 * 1678 + 50 * 1734 + 100 * 2014 + 100 * 2536 + 100 * 2834 = (k - 400) * 2927;
+}
+printf("%lld\n", tong_tien);
 return 0;
 }
