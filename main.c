@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-   int k ;
+   int k;
   long long tong_tien = 0;
   scanf("%d", &k);
 if (k <= 50) {
