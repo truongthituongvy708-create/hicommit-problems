@@ -3,7 +3,7 @@
 int main() {
    int k ;
   long long tong_tien = 0;
-  scanf("%ll", &k);
+  scanf("%d", &k);
 if (k <= 50) {
   tong_tien = k * 1678;
 }
