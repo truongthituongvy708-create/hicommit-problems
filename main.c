@@ -16,7 +16,7 @@ int main() {
   else if (m == 2 ) {
    if ( y % 400 == 0 || (y % 4 == 0 && y % 100 !=0))
       days = 29;    
-    else days 28;   
+    else days = 28;   
   }
   if (d <= days)
     printf("VALID\n");
