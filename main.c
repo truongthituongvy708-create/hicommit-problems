@@ -18,6 +18,7 @@ int main() {
       days = 29;    
     else days = 28;   
   }
+  }
   if (d <= days) {
     printf("VALID\n");
   }   else {
