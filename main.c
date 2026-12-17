@@ -8,7 +8,7 @@ int main() {
   do{
     dem++;
     n/=10;
-  } wwhile (n>0);
+  } while (n>0);
 
   printf("%d", dem);
   return 0;
