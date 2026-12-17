@@ -6,7 +6,7 @@ int main() {
 
    long long gt = 1;
   for (int i=1; i<=n; i++) {
-    gt *=i
+    gt *=i;
   }
   printf("%lld", gt);
   return 0;
