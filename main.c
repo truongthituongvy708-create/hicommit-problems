@@ -20,7 +20,7 @@ int main() {
   }
   }
   if (d <= days) {
-    printf("INVALID\n");
+    printf("VALID\n");
   }   else {
     printf("INVALID\n");
 }
