@@ -9,7 +9,7 @@ int main(void) {
     printf("INVALID\n");
   }
   else if
-    if (m == 1 || m == 3 ||m == 5|| m == 7 || m == 8|| m == 10|| m == 12 ){
+    else { (m == 1 || m == 3 ||m == 5|| m == 7 || m == 8|| m == 10|| m == 12 )
       days = 31;
   }
     else if (m == 4 || m == 6 ||m == 9|| m == 11)
@@ -21,7 +21,7 @@ int main(void) {
     else days = 28;   
   }
 if ( m >= 1 && <= 12 && d >= 1 && y >= 1){
-  if (d <= days) {
+  if (d <= days) {)
     printf("VALID\n");
     else 
     printf("INVALID\n");
