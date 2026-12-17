@@ -22,9 +22,10 @@ int main(void) {
   }
 if ( m >= 1 && <= 12 && d >= 1 && y >= 1){
   if (d <= days) {
-    printf("VALID\n");}
-    else {
-    printf("INVALID\n"); }
-    }
+    printf("VALID\n");
+    else 
+    printf("INVALID\n");
+}
+
   return 0;
 }
