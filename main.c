@@ -1,7 +1,9 @@
 #include <stdio.h>
 
 int main() {
-  if (dtb >= 9.0)
+  float dtb;
+  scanf("%f", &dtb);
+  if (dtb >=9.0)
     printf("A\n");
   else if (dtb >= 8.0)
     printf("B+\n");
