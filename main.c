@@ -1,6 +1,6 @@
 #include <stdio.h>
   int main() {
-  float gpa, min(){
+  float gpa, min;
     int abs;
 
     scanf("%f %f %d", &gpa, &min, &abs);
